@@ -1,0 +1,3 @@
+This project aims to allow for people to run their own smart charging of their cars during off-peak hours. It was initially designed specifically for Nordpool (electricity market place), Easee charge box and Bluelink connected cars but can be extended to support other use cases as well or just function as inspiration.
+
+The logic runs within [Node-RED](https://nodered.org/), an open-source flow-based programming tool. Node-RED runs on a wide variety of hardware.
