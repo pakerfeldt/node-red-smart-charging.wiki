@@ -24,7 +24,7 @@ Choose L2, `Timezone`
 
 Pick your timezone, e.g. `Europe > Stockholm`
 
-# Install Docker
+## Install Docker
 Run the following commands to install docker and docker-compose.
 
 `sudo apt-get update && sudo apt-get upgrade`
