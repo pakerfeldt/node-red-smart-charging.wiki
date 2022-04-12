@@ -1,4 +1,4 @@
-This guide assumes that you have a Raspberry Pi (or other computer) with Docker and docker-compose installed.
+This guide assumes that you have a Raspberry Pi (or other computer) with Docker and docker-compose installed. There's a guide on how to prepare a Raspberry Pi for Smart Charging.
 
 ## Get latest version
 Ensure you're standing in your home folder: `cd` 
