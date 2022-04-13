@@ -5,7 +5,7 @@ Ensure you're standing in your home folder: `cd`
 
 The following command will install
 
-`VERSION=0.1 bash -c 'wget -c https://github.com/pakerfeldt/node-red-smart-charging/archive/refs/tags/v${VERSION}.tar.gz -O - | tar -xz && mv node-red-smart-charging-${VERSION} node-red-smart-charging'`
+`VERSION=latest bash -c 'wget -c https://github.com/pakerfeldt/node-red-smart-charging/archive/refs/tags/${VERSION}.tar.gz -O - | tar -xz && mv node-red-smart-charging-${VERSION} node-red-smart-charging'`
 
 ## Build docker container
 `cd && cd node-red-smart-charging`
